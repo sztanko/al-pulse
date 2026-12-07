@@ -1,0 +1,288 @@
+{
+  "fetched": 4548,
+  "written": 4547,
+  "dropped": 0,
+  "by_rule": {
+    "dropped-field:proprietar": 4548,
+    "dropped-field:email": 4539,
+    "dropped-field:telemovel": 4340,
+    "dropped-field:telefone": 760,
+    "fixed:tidy_text": 738,
+    "fixed:tipo_canonical": 247,
+    "dropped-field:site": 89,
+    "nulled:coords_unparseable": 12,
+    "nulled:coords_lon_equals_lat": 9,
+    "fixed:duplicate_collapsed": 1,
+    "fixed:island_fuzzy": 1,
+    "flagged:rral_reused": 1,
+    "flagged:tipo_missing": 1,
+    "nulled:number_out_of_range": 1
+  },
+  "examples": [
+    {
+      "key": "87.0",
+      "field": "tipo",
+      "rule": "tipo_canonical",
+      "before": "E. Hospedagem",
+      "after": "Estabelecimento de hospedagem",
+      "severity": "fixed"
+    },
+    {
+      "key": "5798.0",
+      "field": "concelho",
+      "rule": "tidy_text",
+      "before": "Santa Cruz das Flores ",
+      "after": "Santa Cruz das Flores",
+      "severity": "fixed"
+    },
+    {
+      "key": "5798.0",
+      "field": "freguesia",
+      "rule": "tidy_text",
+      "before": "Santa Cruz das Flores ",
+      "after": "Santa Cruz das Flores",
+      "severity": "fixed"
+    },
+    {
+      "key": "5798.0",
+      "field": "ilha",
+      "rule": "tidy_text",
+      "before": "Flores ",
+      "after": "Flores",
+      "severity": "fixed"
+    },
+    {
+      "key": "5798.0",
+      "field": "tipo",
+      "rule": "tidy_text",
+      "before": "Apartamento ",
+      "after": "Apartamento",
+      "severity": "fixed"
+    },
+    {
+      "key": "85.0",
+      "field": "tipo",
+      "rule": "tipo_canonical",
+      "before": "E. Hospedagem",
+      "after": "Estabelecimento de hospedagem",
+      "severity": "fixed"
+    },
+    {
+      "key": "3466.0",
+      "field": "tipo",
+      "rule": "tipo_canonical",
+      "before": "E. Hospedagem",
+      "after": "Estabelecimento de hospedagem",
+      "severity": "fixed"
+    },
+    {
+      "key": "2547.0",
+      "field": "morada",
+      "rule": "tidy_text",
+      "before": "Br. Francês, Rua  Almirante Gago Coutinho, nº14",
+      "after": "Br. Francês, Rua Almirante Gago Coutinho, nº14",
+      "severity": "fixed"
+    },
+    {
+      "key": "3087.0",
+      "field": "morada",
+      "rule": "tidy_text",
+      "before": "Rua de Santa Catarina, nº4, Fração  E",
+      "after": "Rua de Santa Catarina, nº4, Fração E",
+      "severity": "fixed"
+    },
+    {
+      "key": "89.0",
+      "field": "tipo",
+      "rule": "tipo_canonical",
+      "before": "E. Hospedagem",
+      "after": "Estabelecimento de hospedagem",
+      "severity": "fixed"
+    },
+    {
+      "key": "4582.0",
+      "field": "tipo",
+      "rule": "tipo_canonical",
+      "before": "E. Hospedagem",
+      "after": "Estabelecimento de hospedagem",
+      "severity": "fixed"
+    },
+    {
+      "key": "2678.0",
+      "field": "tipo",
+      "rule": "tipo_canonical",
+      "before": "E. Hospedagem",
+      "after": "Estabelecimento de hospedagem",
+      "severity": "fixed"
+    },
+    {
+      "key": "5757.0",
+      "field": "coordinates",
+      "rule": "coords_lon_equals_lat",
+      "before": "38.515000994878136,38.515000994878136",
+      "after": "",
+      "severity": "nulled"
+    },
+    {
+      "key": "5874.0",
+      "field": "coordinates",
+      "rule": "coords_unparseable",
+      "before": "",
+      "after": "",
+      "severity": "nulled"
+    },
+    {
+      "key": "5870.0",
+      "field": "coordinates",
+      "rule": "coords_unparseable",
+      "before": "",
+      "after": "",
+      "severity": "nulled"
+    },
+    {
+      "key": "5768.0",
+      "field": "coordinates",
+      "rule": "coords_lon_equals_lat",
+      "before": "37.71717408957674,37.71717408957674",
+      "after": "",
+      "severity": "nulled"
+    },
+    {
+      "key": "5769.0",
+      "field": "coordinates",
+      "rule": "coords_lon_equals_lat",
+      "before": "37.72206733107351,37.72206733107351",
+      "after": "",
+      "severity": "nulled"
+    },
+    {
+      "key": "5866.0",
+      "field": "coordinates",
+      "rule": "coords_unparseable",
+      "before": "",
+      "after": "",
+      "severity": "nulled"
+    },
+    {
+      "key": "5752.0",
+      "field": "ua",
+      "rule": "number_out_of_range",
+      "before": "5752.0",
+      "after": "",
+      "severity": "nulled"
+    },
+    {
+      "key": "5761.0",
+      "field": "coordinates",
+      "rule": "coords_lon_equals_lat",
+      "before": "37.74809051186528,37.74809051186528",
+      "after": "",
+      "severity": "nulled"
+    },
+    {
+      "key": "5846.0",
+      "field": "coordinates",
+      "rule": "coords_unparseable",
+      "before": "",
+      "after": "",
+      "severity": "nulled"
+    },
+    {
+      "key": "5878.0",
+      "field": "coordinates",
+      "rule": "coords_unparseable",
+      "before": "",
+      "after": "",
+      "severity": "nulled"
+    },
+    {
+      "key": "5880.0",
+      "field": "coordinates",
+      "rule": "coords_unparseable",
+      "before": "",
+      "after": "",
+      "severity": "nulled"
+    },
+    {
+      "key": "5765.0",
+      "field": "coordinates",
+      "rule": "coords_lon_equals_lat",
+      "before": "37.738286175474556,37.738286175474556",
+      "after": "",
+      "severity": "nulled"
+    },
+    {
+      "key": "5524.0",
+      "field": "ilha",
+      "rule": "island_fuzzy",
+      "before": "São Miugel",
+      "after": "São Miguel (0.85)",
+      "severity": "fixed"
+    },
+    {
+      "key": "5760.0",
+      "field": "coordinates",
+      "rule": "coords_lon_equals_lat",
+      "before": "37.89606084780231,37.89606084780231",
+      "after": "",
+      "severity": "nulled"
+    },
+    {
+      "key": "5806.0",
+      "field": "tipo",
+      "rule": "tipo_missing",
+      "before": "",
+      "after": "",
+      "severity": "flagged"
+    },
+    {
+      "key": "5765",
+      "field": "rral",
+      "rule": "rral_reused",
+      "before": "Epic Island / Casa Capas",
+      "after": "kept all of them",
+      "severity": "flagged"
+    },
+    {
+      "key": "5537",
+      "field": "rral",
+      "rule": "duplicate_collapsed",
+      "before": "AZORES PEDRA APARTMENTS I",
+      "after": "AZORES PEDRA APARTMENTS I",
+      "severity": "fixed"
+    }
+  ],
+  "fetched_at": "20261207_091608",
+  "gates": [
+    {
+      "name": "row_count",
+      "ok": true,
+      "detail": "4547 rows (expected at least 3000)"
+    },
+    {
+      "name": "has_concelho",
+      "ok": true,
+      "detail": "4541/4547 rows carry a concelho"
+    },
+    {
+      "name": "has_coordinates",
+      "ok": true,
+      "detail": "4526/4547 rows carry usable coordinates"
+    },
+    {
+      "name": "drop_rate",
+      "ok": true,
+      "detail": "0 rows dropped (0.0%)"
+    },
+    {
+      "name": "island_coverage",
+      "ok": true,
+      "detail": "9 of 9 islands present"
+    },
+    {
+      "name": "not_a_partial_pull",
+      "ok": true,
+      "detail": "4547 rows against 4518 last time (floor 3614)"
+    }
+  ]
+}
